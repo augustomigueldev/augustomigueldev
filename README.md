@@ -9,7 +9,7 @@
 
 ### 🚀 Sobre Mim
 
-Olá! Sou o Augusto Miguel, tenho 21 anos, moro em Araguaína - TO e sou estudante de **Análise e Desenvolvimento de Sistemas no IFTO**. 
+Olá! Sou o Augusto Miguel, tenho 22 anos, moro em Araguaína - TO e sou estudante de **Análise e Desenvolvimento de Sistemas no IFTO**. 
 
 Sou fascinado por resolver problemas estruturais e lógicos no ecossistema de tecnologia. Por isso, direcionei meus estudos para o desenvolvimento **Backend**, **Infraestrutura de TI/Hardware** e **Cibersegurança**. Acredito que um bom código backend só é verdadeiramente forte quando roda em uma infraestrutura segura e bem otimizada.
 
